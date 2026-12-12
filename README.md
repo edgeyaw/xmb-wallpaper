@@ -1,8 +1,7 @@
 # XMB Wallpaper for macOS
 
 A native macOS live wallpaper port of the **"PS3 XMB V2"** Wallpaper Engine scene
-([Steam Workshop 2538713679](https://steamcommunity.com/sharedfiles/filedetails/?id=2538713679)), by way of the
-KDE Plasma port [edgeyaw/ps3-xmb-v2-port](https://github.com/edgeyaw/ps3-xmb-v2-port). Swift + Metal, no
+([Steam Workshop 2538713679](https://steamcommunity.com/sharedfiles/filedetails/?id=2538713679)) Swift + Metal, no
 dependencies.
 
 It draws the animated wave, the drifting sparkles and the soft out-of-focus dots behind your desktop icons on
