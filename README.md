@@ -45,6 +45,3 @@ Wave size and shape live at the top of `main.swift` (`waveMid`, `waveAmp`, `wave
   via the KDE port.
 - `halo_6.png` is Wallpaper Engine's built-in particle texture.
 - The look is Sony's PlayStation 3 XMB.
-
-For **personal use** only. Don't redistribute or make this repository public without the Workshop author's
-permission.
